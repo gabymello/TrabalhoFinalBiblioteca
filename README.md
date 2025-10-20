@@ -23,9 +23,8 @@ A conexão é feita pela classe ConexaoDAO, que usa o JDBC para estabelecer o v�
 	3.	Ajuste o usuário e a senha do banco na classe ConexaoDAO.
 	4.	Compile e execute o projeto a partir da classe principal (TelaPrincipal.java).
 	5.	Use as telas de cadastro para testar o sistema.
-
-📜 Script BibliotecaProjeto
-
+	
+👩‍💻 Desenvolvedoras
 Flávia da Silva de Oliveira – responsável pela criação do banco de dados MySQL, desenvolvimento da interface gráfica (VIEW), organização da estrutura do projeto e integração inicial com o banco de dados.
 
 Gabriely Mello – responsável pela implementação das classes DAO e DTO, complementação e aperfeiçoamento do banco de dados, além do desenvolvimento dos códigos internos da View, como as funcionalidades dos botões e a comunicação com o DAO.
