@@ -23,7 +23,17 @@ A conexão é feita pela classe ConexaoDAO, que usa o JDBC para estabelecer o v�
 	3.	Ajuste o usuário e a senha do banco na classe ConexaoDAO.
 	4.	Compile e execute o projeto a partir da classe principal (TelaPrincipal.java).
 	5.	Use as telas de cadastro para testar o sistema.
-	
+
+	📜 Exemplo 
+	CREATE TABLE clientes (
+    id_cliente INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    cpf VARCHAR(14) UNIQUE,
+    telefone VARCHAR(20),
+    email VARCHAR(100),
+    endereco VARCHAR(150)
+);
+
 👩‍💻 Desenvolvedoras
 Flávia da Silva de Oliveira – responsável pela criação do banco de dados MySQL, desenvolvimento da interface gráfica (VIEW), organização da estrutura do projeto e integração inicial com o banco de dados.
 
